@@ -15,3 +15,6 @@ Complete bank management system with user management (binary bit permissions), c
 - File I/O for persistent storage
 - Custom libraries: clsUtil, clsString, clsDate
 
+  ## Note
+  To access the project, Login in with the user: [User2] with the password: [1234]
+
